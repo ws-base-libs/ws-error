@@ -1,5 +1,10 @@
 # ws-error
 
+> [!WARNING]
+> **Archived / Superseded** — This repository has been superseded by [`ws-error-cpp23`](https://github.com/ws-base-libs/ws-error-cpp23) (`v0.2.0+`).
+>
+> All features from `ws-error` (`v0.2.0`) — including scoped-enum `Error<Code>` and the `std::vector<std::string> context` chain — have been amalgamated into [`ws-error-cpp23`](https://github.com/ws-base-libs/ws-error-cpp23) under the canonical `ws-<name>-<language>` naming convention. This repository is being archived and retained for historical and pinned-consumer compatibility only.
+
 **Universal C++23 error contract for `std::expected` — strongly-typed `Error<Code>`
 carrying `code` + `message` + `source`, so every failure is traceable to the call
 site that raised it.**
